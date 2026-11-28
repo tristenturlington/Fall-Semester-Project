@@ -2,6 +2,7 @@ Bella
 same as tristen, different method
 
 Ashtyn
+choose an accuracy, then rank the factors by importance, build regression trees using the top 1 factor, then the top 2, and so on, and compare their RMSE. The smallest group of factors that meets our accuracy goal is the answer
 
 Tristen
 Make splits before (like split countries by developed or developing, or by continent). Then for each group (for example for the developed group) give the regression tree one parameter to use, see how accurately it predicts, then give it the nect factor, see how accurate, repeat. Figure our which parameter gives teh best accuracy. Do the same for the non developed countries and see if the best parameter is the same. 
