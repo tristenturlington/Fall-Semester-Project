@@ -1,0 +1,116 @@
+%%
+%%                  TEMPLATE for Math 436 project report
+%%
+\documentclass[11pt]{amsart}
+%%% WARNING: Do NOT change the page size, fonts, or margins!  Penalties will apply.
+
+
+\usepackage{graphicx}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage{placeins} %enables \FloatBarrier, which prevents figures and tables from going below it.
+\usepackage{hyperref} %makes cross references into hyperlinks. 
+
+ 
+
+%%% WARNING: Do NOT change the page size, fonts, or margins!  Penalties will apply.
+%%% WARNING: Do NOT change the page size, fonts, or margins!  Penalties will apply.
+
+\begin{document}
+
+\title{What Predicts How Long We Live?}
+\author{Isabella Squire, Ashtyn Whipple, Tristen Turlington}
+
+% Change the date to match the date you actually wrote this paper
+\date{29 November 2026} % or use \today
+
+\maketitle % this actually makes the title
+
+\begin{abstract}
+In this paper, we explore models for predicting life expectancy. We use life expectancy data in countries from 2000 to 2015 to understand which factors matter most, where certain factors matter most, and how many factors are needed to predict life expectancy well. First, we fit regression trees to all countries then to each continent separately to see whether the most important predictors change. Second, we use principal component analysis (PCA) to analyze how the factors group together and whether that differs between countries. Third, we find the smallest set of predictors that still predicts life expectancy within our decided target. Across all countries, HIV was the strongest predictor, but the rankings began to change as we looked at each continent specifically. Results suggest continent-specific models are worth building because the most important predictors changed enough that a global model would miss details.
+\end{abstract}
+
+%% First Section
+\section{Background/Motivation}
+
+Background/Motivation and statement of the problem go here. 
+
+Give an adequate explanation of the background for the problem that your group is considering. Explain why this problem is important, and what techniques/methods have been previously used (if any) for this problem or similar ones. If you are deriving and analyzing it for a novel phenomenon you don't need to spend much time on this, but if you are modifying an existing model or reviewing something that is known about a particular model for instance, then you should spend much more time reviewing what is known. This review should help the reader know how your results fit in the greater scheme of things and the impacts that your conclusions/results will have on the bigger picture. 
+
+
+Also reference articles and sources \cite{Vandermeersch} that are relevant or that you used when learning and/or thinking about your project.
+
+\begin{figure}[htb]
+\begin{center} %Put your images in a figure like this
+\includegraphics[width=\textwidth]{lifeexpectancypred.png} % Better to make them pdfs than png or gif or jpeg
+\end{center}
+\caption{Cross-validation RMSE as the number of predictors increases. 
+Using two factors, HIV/AIDS and income composition of resources, 
+produced the lowest RMSE of 4.22 years. Adding more factors did 
+not substantially improve prediction accuracy.  
+}
+\label{fig:MeanSquaredError} % for automatic cross referencing
+\end{figure}
+
+
+
+%% Second Section 
+\section{Modeling}
+\subsection{Model 1 -- Factor Accuracy}
+Our first question was what is the smallest number factors are actually necessary to predict life expectancy reasonably well. We wanted to determine whether a large number of health and economic indicators were needed or whether just a few factors could provide an accurate prediction.
+
+We used a decision tree regression model and ranked the predictors according to their feature importance. To avoid having data from the same country in both the training and testing sets, we split the data by country. We then used five-fold group cross-validation to find the best tree settings. After ranking the factors, we repeatedly fitted models using only the top one factor, the top two factors, and so on. This allowed us to see how prediction accuracy changed as additional factors were included.
+
+HIV/AIDS was the most important predictor of life expectancy. When using only HIV/AIDS, the cross-validation RMSE was 5.89 years. However, when we added income composition of resources as a second predictor, the RMSE dropped to 4.22 years. Adding more factors did not improve the model substantially. In fact, the RMSE generally stayed around 4.4 to 4.6 years as additional predictors were included.
+
+These results suggest that only two factors, HIV/AIDS and income composition of resources, are needed to predict life expectancy reasonably well. Although life expectancy is influenced by many different social, economic, and health conditions, a small number of indicators can capture much of the predictive information in the data.
+
+\subsection{Model 2 -- Regression Trees}
+We now fit a regression tree to all countries to see which factors best predicts life expectancy. A tree is useful here becasue its structure splits on the factor that best seperates their life expectancies. To avoid testing on countries the model had already seen, we split the data by country rather than row since the data contains each country data from 2000 to 2015. We also choose the best tree settings with maximum depth of 5 and minimum of 10 samples per leaf.
+
+Our first run did not give us necesarily what we wanted. The tree kept splitting on the same factor repeatedly and it used adult mortality, which is too close to what we are solving for in our outcome. Thus in our next run, we removed adult morality rate, under five deaths, and the thinness column, still taking into account infant deaths. This result was much clearer. HIV/AIDS death rate dominated the tree, accounting for about 66\% of the total error reduction. The root split was about 0.7, seperating countries with an average life expectancy near 74 years from those near 57 years. Income composition of resources was second and chooling being the third most important factor. These two overlap heavily becasue both reflect overall development. Nearly every other factor, including alcohol, health spending , vaccination coverage , measles, and development status, contributed close to 0 in this regression tree model. This doesn't mean these factors are unimportant since a tree often tends to use one predictor and puts less importance on the others.
+
+Since HIV/AIDS was so dominant, we also ran the tree without it to see what it might be hiding. Without HIV, the top factors became income composition of resources with 77.7\%, Polio at 5.1\% and Alcohol 4.9\%.
+
+Lastly in the tree regression model, we fit seperate trees for each continent to check whether the global result was covering smaller regional differences. Between the six continents, HIV/AIDS was the leading factor in two, income competition of resrouces in two, and thinness 5-9 years in one.
+
+\subsection{Model 3 -- Principal Component Analysis}
+Text for this model.
+
+
+%% Third Section
+\section{Results}
+
+Clearly and succinctly state and describe the conclusions that you can draw from the model you have achieved (or the many failed attempts), and your numerical simulations.  Does your model(s) perform well quantitatively or qualitatively?
+
+%%Fourth Section
+\section{Analysis/Conclusions}
+
+Discuss the appropriateness of the techniques/methods you employed in modeling. Did your group appropriately model the chosen phenomenon? If not, what different steps could you have taken if you had more time? What did you learn about the techniques/method that were used in the group project? If your model was successful, what additional insight/conclusions could you obtain from it? For instance, if you had a successfully modified SIR model, how might it affect different government policy? If you had a successful model for the spread of inaccurate information on social media, how might it be implemented to help reduce the spread of inaccurate information?
+
+
+\section{AI Disclosure}
+
+AI was used in the following ways on this project: ...
+
+
+AI was not used to write the text of the report, develop the models, nor analyze and evaluate our models, except as a peer reviewer after we had already submitted our draft for peer review.
+
+\vspace*{1in}
+This part should all be done before you get to \emph{page 11}.  The bibliography can spill on to page 11, but we won't read text or look at figures that go past the end of page 10.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Bibliography below
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\FloatBarrier % Keep the figures from being put after the bibliography
+\newpage
+%% If using bibtex, leave this uncommented
+\bibliography{refs} %if using bibtex, call your bibtex file refs.bib
+\bibliographystyle{alpha}
+
+%% If not using bibtex, comment out the previous two lines and uncomment those below
+%\begin{thebibliography}{99}
+%\bibitem{Vandermeersch} First reference goes here
+%\end{thebibliography}
+
+\end{document}
