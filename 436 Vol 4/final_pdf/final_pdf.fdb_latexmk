@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex final_pdf"] 1796233500 "final_pdf.aux" "final_pdf.bbl" "final_pdf" 1796233502 0
+["bibtex final_pdf"] 1796245125 "final_pdf.aux" "final_pdf.bbl" "final_pdf" 1796245616 0
   "./refs.bib" 1796232504 6373 4449e79bb9f695ee9210b10aca4e90d0 ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/base/unsrt.bst" 1292289607 18030 1376b4b231b50c66211e47e42eda2875 ""
-  "final_pdf.aux" 1796233502 5952 f1a8184572bf390b06178aee116f53dd "pdflatex"
+  "final_pdf.aux" 1796245616 6076 22daad4331f7075ea33899b4772d6077 "pdflatex"
   (generated)
   "final_pdf.bbl"
   "final_pdf.blg"
   (rewritten before read)
-["pdflatex"] 1796233500 "final_pdf.tex" "final_pdf.pdf" "final_pdf" 1796233502 0
+["pdflatex"] 1796245614 "final_pdf.tex" "final_pdf.pdf" "final_pdf" 1796245616 0
   "/etc/texmf/web2c/texmf.cnf" 1794509085 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -106,10 +106,10 @@
   "Population Dynamics Bee Support.png" 1794942301 84441 57a49dafcba152c63ce7f6925d997b7a ""
   "Population Dynamics Caterpillar Reduction.png" 1794942301 95781 b2688bd2a159c6b2fcbe7cf6eb11b381 ""
   "Population Dynamics No Intervention.png" 1794942301 74749 a3abd75f05f8ffd59f2dfe6d804747d7 ""
-  "final_pdf.aux" 1796233502 5952 f1a8184572bf390b06178aee116f53dd "pdflatex"
-  "final_pdf.bbl" 1796233500 4452 46797a4314917e64500ed9da72b49bcb "bibtex final_pdf"
-  "final_pdf.out" 1796233502 2514 de6376afb1485aa9728553e4e3cc095b "pdflatex"
-  "final_pdf.tex" 1796233480 22355 27f40ec1d87654551c928df6ee0108a9 ""
+  "final_pdf.aux" 1796245616 6076 22daad4331f7075ea33899b4772d6077 "pdflatex"
+  "final_pdf.bbl" 1796245125 4452 3bdbe1d8fd579ba08f3e7c7598189b16 "bibtex final_pdf"
+  "final_pdf.out" 1796245616 2650 94dcdaa831d839e392e0c4592837788c "pdflatex"
+  "final_pdf.tex" 1796245584 22324 90ae974f1b494437c03cb2207c10e632 ""
   "model 1 bifurcation.png" 1796176758 83437 46716ed3055397fa12898dd97f848698 ""
   "model 1 population dynamics.png" 1796232504 38939 47ce99a7c74303c16ce83239748b71a1 ""
   "model2_bees.png" 1796232504 61412 031f5f8f99fd425f36b82b617baada43 ""
