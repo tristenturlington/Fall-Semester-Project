@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian) (preloaded format=pdflatex 2026.11.17)  2 DEC 2026 10:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian) (preloaded format=pdflatex 2026.11.17)  2 DEC 2026 14:06
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -361,54 +361,54 @@ s; reported on input line 28.
 Underfull \vbox (badness 3375) has occurred while \output is active []
 
  [3]
-<model 1 population dynamics.png, id=102, 618.6312pt x 342.5598pt>
+<model 1 population dynamics.png, id=115, 618.6312pt x 342.5598pt>
 File: model 1 population dynamics.png Graphic file (type png)
 <use model 1 population dynamics.png>
 Package pdftex.def Info: model 1 population dynamics.png  used on input line 15
-2.
+3.
 (pdftex.def)             Requested size: 288.0011pt x 159.47682pt.
-<model 1 bifurcation.png, id=104, 1004.553pt x 354.123pt>
+<model 1 bifurcation.png, id=117, 1004.553pt x 354.123pt>
 File: model 1 bifurcation.png Graphic file (type png)
 <use model 1 bifurcation.png>
-Package pdftex.def Info: model 1 bifurcation.png  used on input line 159.
+Package pdftex.def Info: model 1 bifurcation.png  used on input line 160.
 (pdftex.def)             Requested size: 288.0011pt x 101.52588pt.
 
 [4]
-<model2_plants.png, id=123, 643.203pt x 426.393pt>
+<model2_plants.png, id=132, 643.203pt x 426.393pt>
 File: model2_plants.png Graphic file (type png)
 <use model2_plants.png>
-Package pdftex.def Info: model2_plants.png  used on input line 175.
+Package pdftex.def Info: model2_plants.png  used on input line 176.
 (pdftex.def)             Requested size: 172.79846pt x 114.54858pt.
-<model2_caterpillars.png, id=124, 643.203pt x 426.393pt>
+<model2_caterpillars.png, id=133, 643.203pt x 426.393pt>
 File: model2_caterpillars.png Graphic file (type png)
 <use model2_caterpillars.png>
-Package pdftex.def Info: model2_caterpillars.png  used on input line 177.
+Package pdftex.def Info: model2_caterpillars.png  used on input line 178.
 (pdftex.def)             Requested size: 172.79846pt x 114.54858pt.
-<model2_bees.png, id=125, 643.203pt x 426.393pt>
+<model2_bees.png, id=134, 643.203pt x 426.393pt>
 File: model2_bees.png Graphic file (type png)
 <use model2_bees.png>
-Package pdftex.def Info: model2_bees.png  used on input line 180.
+Package pdftex.def Info: model2_bees.png  used on input line 181.
 (pdftex.def)             Requested size: 172.79846pt x 114.54858pt.
  [5 <./model 1 population dynamics.png> <./model 1 bifurcation.png>]
 [6 <./model2_plants.png> <./model2_caterpillars.png> <./model2_bees.png>]
-<Population Dynamics No Intervention.png, id=147, 614.7768pt x 338.9463pt>
+<Population Dynamics No Intervention.png, id=151, 614.7768pt x 338.9463pt>
 File: Population Dynamics No Intervention.png Graphic file (type png)
 <use Population Dynamics No Intervention.png>
 Package pdftex.def Info: Population Dynamics No Intervention.png  used on input
- line 198.
+ line 199.
 (pdftex.def)             Requested size: 259.20044pt x 142.90987pt.
-<Population Dynamics Bee Support.png, id=148, 614.7768pt x 338.9463pt>
+<Population Dynamics Bee Support.png, id=152, 614.7768pt x 338.9463pt>
 File: Population Dynamics Bee Support.png Graphic file (type png)
 <use Population Dynamics Bee Support.png>
 Package pdftex.def Info: Population Dynamics Bee Support.png  used on input lin
-e 201.
+e 202.
 (pdftex.def)             Requested size: 259.20044pt x 142.90987pt.
-<Population Dynamics Caterpillar Reduction.png, id=149, 614.7768pt x 338.9463pt
+<Population Dynamics Caterpillar Reduction.png, id=153, 614.7768pt x 338.9463pt
 >
 File: Population Dynamics Caterpillar Reduction.png Graphic file (type png)
 <use Population Dynamics Caterpillar Reduction.png>
 Package pdftex.def Info: Population Dynamics Caterpillar Reduction.png  used on
- input line 204.
+ input line 205.
 (pdftex.def)             Requested size: 259.20044pt x 142.90987pt.
 
 [7
@@ -441,13 +441,13 @@ Underfull \hbox (badness 10000) in paragraph at lines 96--102
 
 ) [10] (./final_pdf.aux)
 Package rerunfilecheck Info: File `final_pdf.out' has not changed.
-(rerunfilecheck)             Checksum: DE6376AFB1485AA9728553E4E3CC095B;2514.
+(rerunfilecheck)             Checksum: 94DCDAA831D839E392E0C4592837788C;2650.
  ) 
 Here is how much of TeX's memory you used:
- 9970 strings out of 477975
- 152995 string characters out of 5839280
+ 9972 strings out of 477975
+ 153025 string characters out of 5839280
  1864330 words of memory out of 5000000
- 29778 multiletter control sequences out of 15000+600000
+ 29779 multiletter control sequences out of 15000+600000
  520547 words of font info for 64 fonts, out of 8000000 for 9000
  220 hyphenation exceptions out of 8191
  75i,10n,76p,1466b,462s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -463,10 +463,10 @@ msfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
 s/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cm
 ti9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb
 >
-Output written on final_pdf.pdf (10 pages, 751846 bytes).
+Output written on final_pdf.pdf (10 pages, 752122 bytes).
 PDF statistics:
- 248 PDF objects out of 1000 (max. 8388607)
- 194 compressed objects within 2 object streams
- 45 named destinations out of 1000 (max. 500000)
- 161 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 252 PDF objects out of 1000 (max. 8388607)
+ 198 compressed objects within 2 object streams
+ 46 named destinations out of 1000 (max. 500000)
+ 169 words of extra memory for PDF output out of 10000 (max. 10000000)
 
