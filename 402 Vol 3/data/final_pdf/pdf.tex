@@ -41,9 +41,12 @@ Also reference articles and sources \cite{Vandermeersch} that are relevant or th
 
 \begin{figure}[htb]
 \begin{center} %Put your images in a figure like this
-\includegraphics[width=\textwidth]{Myfig.pdf} % Better to make them pdfs than png or gif or jpeg
+\includegraphics[width=\textwidth]{lifeexpectancypred.png} % Better to make them pdfs than png or gif or jpeg
 \end{center}
-\caption{Plots should be high resolution (pdf 300dpi), uncluttered, a reasonable size, and easily readable and understandable. If you make plots in MatPlotLib, be sure to set the \texttt{figsize} option to be the actual size in inches that your final figure will be in the LaTeX document (so width 5 for a full-width figure).  Otherwise when you put your figure in your document it will scale the text to be a bad size---either too big or too small.  All figures should have a complete caption that helps the reader make sense of the figure even if they haven't read the paper yet. Here is an example: This figure shows the risk or mean squared error (in black) of for a generic family of regression models as a function of model complexity (the number of free parameters in the model).  The generalized aliasing decomposition shows that the risk is the sum of three parts: Model insufficiency (red), Data insufficiency (green), and Aliasing (blue).  Model insufficiency is monotonically decreasing as a function of complexity, Data insufficiency vanishes when the number of parameters is less than the number of training points (the classical regime), but increases monotonically in the modern regime (where the number of parameters is greater than the number of data points).  Aliasing generally increases up to the interpolation threshold and decreases thereafter, converging to zero almost surely as the number of parameters goes to infinity.  
+\caption{Cross-validation RMSE as the number of predictors increases. 
+Using two factors, HIV/AIDS and income composition of resources, 
+produced the lowest RMSE of 4.22 years. Adding more factors did 
+not substantially improve prediction accuracy.  
 }
 \label{fig:MeanSquaredError} % for automatic cross referencing
 \end{figure}
@@ -53,7 +56,13 @@ Also reference articles and sources \cite{Vandermeersch} that are relevant or th
 %% Second Section 
 \section{Modeling}
 \subsection{Model 1 -- Factor Accuracy}
-Text for this model.
+Our first question was what is the smallest number factors are actually necessary to predict life expectancy reasonably well. We wanted to determine whether a large number of health and economic indicators were needed or whether just a few factors could provide an accurate prediction.
+
+We used a decision tree regression model and ranked the predictors according to their feature importance. To avoid having data from the same country in both the training and testing sets, we split the data by country. We then used five-fold group cross-validation to find the best tree settings. After ranking the factors, we repeatedly fitted models using only the top one factor, the top two factors, and so on. This allowed us to see how prediction accuracy changed as additional factors were included.
+
+HIV/AIDS was the most important predictor of life expectancy. When using only HIV/AIDS, the cross-validation RMSE was 5.89 years. However, when we added income composition of resources as a second predictor, the RMSE dropped to 4.22 years. Adding more factors did not improve the model substantially. In fact, the RMSE generally stayed around 4.4 to 4.6 years as additional predictors were included.
+
+These results suggest that only two factors, HIV/AIDS and income composition of resources, are needed to predict life expectancy reasonably well. Although life expectancy is influenced by many different social, economic, and health conditions, a small number of indicators can capture much of the predictive information in the data.
 
 \subsection{Model 2 -- Regression Trees}
 We now fit a regression tree to all countries to see which factors best predicts life expectancy. A tree is useful here becasue its structure splits on the factor that best seperates their life expectancies. To avoid testing on countries the model had already seen, we split the data by country rather than row since the data contains each country data from 2000 to 2015. We also choose the best tree settings with maximum depth of 5 and minimum of 10 samples per leaf.

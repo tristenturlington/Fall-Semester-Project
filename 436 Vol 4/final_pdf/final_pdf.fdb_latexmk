@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex final_pdf"] 1795045993.67357 "final_pdf.aux" "final_pdf.bbl" "final_pdf" 1795046885.25936 0
-  "./refs.bib" 1795017700.27294 4109 e0407b5e4e8ecc227ae27b9a824c2e75 ""
+["bibtex final_pdf"] 1796175576.4953 "final_pdf.aux" "final_pdf.bbl" "final_pdf" 1796175578.35312 0
+  "./refs.bib" 1795070510.83472 5425 7ae2759ce0b2cd1dd0b30b229e87c5e2 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/unsrt.bst" 1292289607 18030 1376b4b231b50c66211e47e42eda2875 ""
-  "final_pdf.aux" 1795046885.08166 4630 9a7ae2fb5bbd0540abf1f848cd363a0e "pdflatex"
+  "final_pdf.aux" 1796175578.17192 5274 0103d6198447a201eeda47b44f838ace "pdflatex"
   (generated)
   "final_pdf.bbl"
   "final_pdf.blg"
   (rewritten before read)
-["pdflatex"] 1795046883.27466 "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" "final_pdf.pdf" "final_pdf" 1795046885.25948 0
-  "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" 1795046883.09756 19423 cba4ef6b01043c0534b92513e55dd7fb ""
+["pdflatex"] 1796175576.64837 "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" "final_pdf.pdf" "final_pdf" 1796175578.3532 0
+  "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" 1795070735.05421 20996 566dd05d0c9bf7ed4ab3a00a4201d8c5 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -35,6 +35,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1136768653 1120 8b7d695260f3cff42e636090a8002094 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy9.tfm" 1136768653 1116 25a7bf822c58caf309a702ef79f4afbb ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmti9.tfm" 1136768653 1476 cccc6cc4935c18ec3d5623b77ecb8b74 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmtt9.tfm" 1136768653 764 c98a2af25c99b73a368cf7336e255190 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb" 1248133631 34811 78b52f49e893bcba91bd7581cdc144c0 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb" 1248133631 32001 6aeea3afe875097b1eb0da29acd61e28 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb" 1248133631 30251 6afa5cb1d0204815a708a080681d4674 ""
@@ -46,6 +47,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb" 1248133631 32626 4f5c1b83753b1dd3a97d1b399a005b4b ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb" 1248133631 36310 f5ddc6715cc60deb16d9db5ded6a9391 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb" 1248133631 29078 718ea4567ceff944262b0f5b0800e1d9 ""
   "/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/local/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty" 1576625341 40635 c40361e206be584d448876bba8a64a3b ""
   "/usr/local/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty" 1576016050 33961 6b5c75130e435b2bfdb9f480a09a39f9 ""
@@ -99,11 +101,11 @@
   "Population Dynamics Bee Support.png" 1794929636.90801 84441 57a49dafcba152c63ce7f6925d997b7a ""
   "Population Dynamics Caterpillar Reduction.png" 1794929636.90894 95781 b2688bd2a159c6b2fcbe7cf6eb11b381 ""
   "Population Dynamics No Intervention.png" 1794929636.91022 74749 a3abd75f05f8ffd59f2dfe6d804747d7 ""
-  "final_pdf.aux" 1795046885.08166 4630 9a7ae2fb5bbd0540abf1f848cd363a0e "pdflatex"
-  "final_pdf.bbl" 1795045993.76643 1182 786101f79128cbbad90ab5268d6d35f4 "bibtex final_pdf"
-  "final_pdf.out" 1795046885.08211 2683 c136148432689b5ddbdc03fe01d54b9e "pdflatex"
-  "final_pdf.tex" 1795046883.09756 19423 cba4ef6b01043c0534b92513e55dd7fb ""
-  "model 1 bifurcation.png" 1794929636.92193 242257 7cb1fabbc86f5f8521feda0b70b56779 ""
+  "final_pdf.aux" 1796175578.17192 5274 0103d6198447a201eeda47b44f838ace "pdflatex"
+  "final_pdf.bbl" 1796175576.6371 2220 1f834c20c8ef9725c670818162f41332 "bibtex final_pdf"
+  "final_pdf.out" 1796175578.17241 2683 c136148432689b5ddbdc03fe01d54b9e "pdflatex"
+  "final_pdf.tex" 1795070735.05421 20996 566dd05d0c9bf7ed4ab3a00a4201d8c5 ""
+  "model 1 bifurcation.png" 1796175567.84295 83437 46716ed3055397fa12898dd97f848698 ""
   "model 1 population dynamics.png" 1794939126.47726 37661 c99e824378df41a6004b45ada448f782 ""
   "model2_bees.png" 1794929636.92364 168963 886f90fe01c934b8b1261e65de6238a6 ""
   "model2_caterpillars.png" 1794929636.92444 168495 30a64a27ac96bfc42f7d997b41342dfe ""
