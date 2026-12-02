@@ -1,4 +1,4 @@
-\begin{thebibliography}{1}
+\begin{thebibliography}{10}
 
 \bibitem{johnson2016}
 Matthew~P. Johnson.
@@ -6,7 +6,7 @@ Matthew~P. Johnson.
 \newblock {\em Essays in Biochemistry}, 60(3):255--273, October 2016.
 
 \bibitem{grant2022}
-Tyler~J. Grant, Kelsey~E. Fisher, Niranjana Krishnan, Alexander~N. Mullins, Richard~L. Hellmich, Thomas~W. Sappington, James~S. Adelman, Joel~R. Coats, Robert~G. Hartzler, John~M. Pleasants, et~al.
+Tyler~J. Grant, Kelsey~E. Fisher, Niranjana Krishnan, Alexander~N. Mullins, Richard~L. Hellmich, Thomas~W. Sappington, James~S. Adelman, Joel~R. Coats, Robert~G. Hartzler, John~M. Pleasants, and Steven~P. Bradbury.
 \newblock Monarch butterfly ecology, behavior, and vulnerabilities in {North Central United States} agricultural landscapes.
 \newblock {\em BioScience}, 72(12):1176--1203, December 2022.
 
@@ -35,7 +35,42 @@ Katrin Grunert, Helge Holden, Espen~R. Jakobsen, and Nils~Chr. Stenseth.
 \bibitem{mcpeek2022}
 Sarah~J. McPeek, Judith~L. Bronstein, and Mark~A. McPeek.
 \newblock Eco-evolutionary feedbacks among pollinators, herbivores, and their plant resources.
-\newblock {\em Evolution}, 76(6):1287--1300, 2022.
+\newblock {\em Evolution}, 76(6):1287--1300, June 2022.
+
+\bibitem{pocius2017}
+Victoria~M. Pocius, Diane~M. Debinski, John~M. Pleasants, Keith~G. Bidne, Richard~L. Hellmich, and Lincoln~P. Brower.
+\newblock Milkweed matters: Monarch butterfly ({Lepidoptera}: {Nymphalidae}) survival and development on nine {Midwestern} milkweed species.
+\newblock {\em Environmental Entomology}, 46(5):1098--1105, September 2017.
+
+\bibitem{mach2023}
+Bernadette~M. Mach, William Long, Jaret~C. Daniels, and Adam~G. Dale.
+\newblock Aphid infestations reduce monarch butterfly colonization, herbivory, and growth on ornamental milkweed.
+\newblock {\em PLoS ONE}, 18(7):e0288407, July 2023.
+
+\bibitem{fisher2026}
+Kelsey~E. Fisher, Caleb~B. Bryan, Cody Acevedo, Kevin~E. Anderson, Kira~M. Goldman, Karena Kulakowski, Samantha~N. Shimota, and Steven~P. Bradbury.
+\newblock Impacts of common milkweed (\textit{{Asclepias syriaca}}) leaf age on larval monarch (\textit{{Danaus plexippus}}) survival, growth, development, and feeding behavior.
+\newblock {\em Insects}, 17(2):215, February 2026.
+
+\bibitem{xerces2014}
+Brianna Borders and Eric Lee-M{\"a}der.
+\newblock {\em {Milkweeds: A Conservation Practitioner's Guide: Plant Ecology, Seed Production Methods, and Habitat Restoration Opportunities}}.
+\newblock The Xerces Society for Invertebrate Conservation, Portland, OR, 2014.
+
+\bibitem{minahan2018}
+Danny~F. Minahan and Johanne Brunet.
+\newblock Strong interspecific differences in foraging activity observed between honey bees and bumble bees using miniaturized radio frequency identification ({RFID}).
+\newblock {\em Frontiers in Ecology and Evolution}, 6:156, October 2018.
+
+\bibitem{dasilva2000}
+Eunice~V. Da~Silva-Matos and Carlos~A. Gar{\'o}falo.
+\newblock Worker life tables, survivorship, and longevity in colonies of \textit{{Bombus (Fervidobombus) atratus}} ({Hymenoptera}: {Apidae}).
+\newblock {\em Revista de Biolog{\'i}a Tropical}, 48(2--3):657--664, June 2000.
+
+\bibitem{howard2014}
+Aaron~F. Howard and Edward~M. Barrows.
+\newblock Self-pollination rate and floral-display size in \textit{{Asclepias syriaca}} ({Common Milkweed}) with regard to floral-visitor taxa.
+\newblock {\em BMC Evolutionary Biology}, 14:144, June 2014.
 
 \bibitem{ucipmLeafFeedingCaterpillars}
 {University of California Statewide Integrated Pest Management Program}.
