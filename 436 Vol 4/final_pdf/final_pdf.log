@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  2 DEC 2026 17:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  2 DEC 2026 17:46
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -298,44 +298,44 @@ Class amsart Warning: Abstract should precede \maketitle in AMS document classes
 <model 1 population dynamics.png, id=115, 618.6312pt x 342.5598pt>
 File: model 1 population dynamics.png Graphic file (type png)
 <use model 1 population dynamics.png>
-Package pdftex.def Info: model 1 population dynamics.png  used on input line 153.
+Package pdftex.def Info: model 1 population dynamics.png  used on input line 155.
 (pdftex.def)             Requested size: 288.0011pt x 159.47682pt.
 <model 1 bifurcation.png, id=117, 1004.553pt x 354.123pt>
 File: model 1 bifurcation.png Graphic file (type png)
 <use model 1 bifurcation.png>
-Package pdftex.def Info: model 1 bifurcation.png  used on input line 160.
+Package pdftex.def Info: model 1 bifurcation.png  used on input line 162.
 (pdftex.def)             Requested size: 288.0011pt x 101.52588pt.
  [4]
 <model2_plants.png, id=132, 643.203pt x 426.393pt>
 File: model2_plants.png Graphic file (type png)
 <use model2_plants.png>
-Package pdftex.def Info: model2_plants.png  used on input line 176.
+Package pdftex.def Info: model2_plants.png  used on input line 178.
 (pdftex.def)             Requested size: 172.79846pt x 114.54858pt.
 <model2_caterpillars.png, id=133, 643.203pt x 426.393pt>
 File: model2_caterpillars.png Graphic file (type png)
 <use model2_caterpillars.png>
-Package pdftex.def Info: model2_caterpillars.png  used on input line 178.
+Package pdftex.def Info: model2_caterpillars.png  used on input line 180.
 (pdftex.def)             Requested size: 172.79846pt x 114.54858pt.
 <model2_bees.png, id=134, 643.203pt x 426.393pt>
 File: model2_bees.png Graphic file (type png)
 <use model2_bees.png>
-Package pdftex.def Info: model2_bees.png  used on input line 181.
+Package pdftex.def Info: model2_bees.png  used on input line 183.
 (pdftex.def)             Requested size: 172.79846pt x 114.54858pt.
  [5 <./model 1 population dynamics.png> <./model 1 bifurcation.png>] [6 <./model2_plants.png> <./model2_caterpillars.png> <./model2_bees.png>]
 <Population Dynamics No Intervention.png, id=151, 614.7768pt x 338.9463pt>
 File: Population Dynamics No Intervention.png Graphic file (type png)
 <use Population Dynamics No Intervention.png>
-Package pdftex.def Info: Population Dynamics No Intervention.png  used on input line 199.
+Package pdftex.def Info: Population Dynamics No Intervention.png  used on input line 201.
 (pdftex.def)             Requested size: 259.20044pt x 142.90987pt.
 <Population Dynamics Bee Support.png, id=152, 614.7768pt x 338.9463pt>
 File: Population Dynamics Bee Support.png Graphic file (type png)
 <use Population Dynamics Bee Support.png>
-Package pdftex.def Info: Population Dynamics Bee Support.png  used on input line 202.
+Package pdftex.def Info: Population Dynamics Bee Support.png  used on input line 204.
 (pdftex.def)             Requested size: 259.20044pt x 142.90987pt.
 <Population Dynamics Caterpillar Reduction.png, id=153, 614.7768pt x 338.9463pt>
 File: Population Dynamics Caterpillar Reduction.png Graphic file (type png)
 <use Population Dynamics Caterpillar Reduction.png>
-Package pdftex.def Info: Population Dynamics Caterpillar Reduction.png  used on input line 205.
+Package pdftex.def Info: Population Dynamics Caterpillar Reduction.png  used on input line 207.
 (pdftex.def)             Requested size: 259.20044pt x 142.90987pt.
  [7
 
@@ -376,7 +376,7 @@ Here is how much of TeX's memory you used:
  1302 hyphenation exceptions out of 8191
  75i,10n,79p,1538b,463s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb>
-Output written on final_pdf.pdf (10 pages, 750972 bytes).
+Output written on final_pdf.pdf (10 pages, 750970 bytes).
 PDF statistics:
  252 PDF objects out of 1000 (max. 8388607)
  198 compressed objects within 2 object streams

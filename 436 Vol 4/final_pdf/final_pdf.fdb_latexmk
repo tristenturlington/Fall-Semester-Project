@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex final_pdf"] 1796258747.15972 "final_pdf.aux" "final_pdf.bbl" "final_pdf" 1796258748.36686 0
+["bibtex final_pdf"] 1796258747.15972 "final_pdf.aux" "final_pdf.bbl" "final_pdf" 1796258802.25776 0
   "./refs.bib" 1796180609.24744 6373 4449e79bb9f695ee9210b10aca4e90d0 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/unsrt.bst" 1292289607 18030 1376b4b231b50c66211e47e42eda2875 ""
-  "final_pdf.aux" 1796258748.18804 5684 68ee771d786718d27e44d78da0de2def "pdflatex"
+  "final_pdf.aux" 1796258802.06153 5684 68ee771d786718d27e44d78da0de2def "pdflatex"
   (generated)
   "final_pdf.bbl"
   "final_pdf.blg"
   (rewritten before read)
-["pdflatex"] 1796258747.23669 "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" "final_pdf.pdf" "final_pdf" 1796258748.36697 0
-  "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" 1796258745.73274 22687 34f1b50d6d84905d168c17dedf81f8ac ""
+["pdflatex"] 1796258801.06939 "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" "final_pdf.pdf" "final_pdf" 1796258802.25787 0
+  "/Users/ashtynwhipple/School/Fall-Semester-Project/436 Vol 4/final_pdf/final_pdf.tex" 1796258800.86619 22694 5c96de1d1e3f616eb0ac7304b50b5254 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1246382020 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
@@ -101,10 +101,10 @@
   "Population Dynamics Bee Support.png" 1794929636.90801 84441 57a49dafcba152c63ce7f6925d997b7a ""
   "Population Dynamics Caterpillar Reduction.png" 1794929636.90894 95781 b2688bd2a159c6b2fcbe7cf6eb11b381 ""
   "Population Dynamics No Intervention.png" 1794929636.91022 74749 a3abd75f05f8ffd59f2dfe6d804747d7 ""
-  "final_pdf.aux" 1796258748.18804 5684 68ee771d786718d27e44d78da0de2def "pdflatex"
+  "final_pdf.aux" 1796258802.06153 5684 68ee771d786718d27e44d78da0de2def "pdflatex"
   "final_pdf.bbl" 1796258747.23522 4408 6b610778538e5d6a25a4560a596209bc "bibtex final_pdf"
-  "final_pdf.out" 1796258748.18864 2650 94dcdaa831d839e392e0c4592837788c "pdflatex"
-  "final_pdf.tex" 1796258745.73274 22687 34f1b50d6d84905d168c17dedf81f8ac ""
+  "final_pdf.out" 1796258802.06206 2650 94dcdaa831d839e392e0c4592837788c "pdflatex"
+  "final_pdf.tex" 1796258800.86619 22694 5c96de1d1e3f616eb0ac7304b50b5254 ""
   "model 1 bifurcation.png" 1796175567.84295 83437 46716ed3055397fa12898dd97f848698 ""
   "model 1 population dynamics.png" 1796180512.76939 38939 47ce99a7c74303c16ce83239748b71a1 ""
   "model2_bees.png" 1796180841.58007 61412 031f5f8f99fd425f36b82b617baada43 ""
