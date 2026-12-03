@@ -26,7 +26,7 @@
 \maketitle % this actually makes the title
 
 \begin{abstract}
-In this paper, we explore ODE-based models for the fluctuations of plant, caterpillar, and bee populations. We begin with a classic plant--caterpillar model (which follows the structure of a predator--prey system) and then extend it by adding a third species. Bees enter the model as mutualists. By incorporating carrying capacity, density-dependent competition among bees, and species interaction rates, we analyze the model's equilibria, their stability, and the resulting population dynamics. We then use our model to explore possible human interventions and compare their effectiveness in supporting plant growth.
+In this paper, we explore ODE-based models for the fluctuations of plant, caterpillar, and bee populations. We begin with a classic plant--caterpillar model, which follows the structure of a predator--prey system, and then extend it by adding a third species. Bees enter the model as mutualists. By incorporating carrying capacity, density-dependent competition among bees, and species interaction rates, we analyze the model's equilibria, their stability, and the resulting population dynamics. We then use our model to explore possible human interventions and compare their effectiveness in supporting plant growth.
 \end{abstract}
 
 %% First Section
@@ -93,7 +93,7 @@ K>\frac{\mu}{\varepsilon a}.
 
 This condition indicates that the plant carrying capacity must be sufficiently large to support both populations. The extinction equilibrium is a saddle point, while the plant-only equilibrium is stable below this threshold. Above the threshold, the coexistence equilibrium is stable. These results show that the model can represent several realistic ecological outcomes, including extinction, plant survival without herbivores, and coexistence between plants and caterpillars.
 
-Model 1 was designed to be simple enough to represent the primary interactions between the two species while incorporating important ecological factors, particularly carrying capacity, which accounts for environmental limits on plant growth. We didn't chose another model because it could introduce unnecessary complexity that could make the system more difficult to analyze.
+Model 1 was designed to be simple enough to represent the primary interactions between the two species while incorporating important ecological factors, particularly carrying capacity, which accounts for environmental limits on plant growth. We chose the Lokta-Volterra framework due to its well established use in describing predator-prey systems, and modified it to include carrying capacity. We avoided introducing additional complexity to allow for clear analysis.
 
 This model describes the interactions between flowering plants and caterpillars but does not account for the role of bees in pollination. Since bees contribute to plant reproduction and growth, their presence may also indirectly affect caterpillar populations by changing food availability. Therefore, we extend the model by adding bees to investigate how pollination influences plant growth and the balance between all three populations.
 
@@ -116,6 +116,8 @@ We retain logistic plant growth without bees, assuming that some baseline growth
 
 We then add an equation for the bee population. We again represent flower visitation by $\frac{vPB}{H+P}$ and multiply it by $\gamma$, the contribution of flower visits to bee population growth. Finally, $d$ represents the natural bee mortality rate, and $q$ controls the strength of competition among bees. The $B^2$ term makes losses from competition increase more rapidly as the bee population grows.
 
+
+This form of the bee equation was chosen so that bees cannot have unlimited growth. Without adding in the competition term, unlimited bee growth can happen when reproduction exceeds mortality. We added in density dependent competition so that bee abundance can be finite. This assumption is realistic- studies have shown that competition between bees increases as bees increase due to limited resources~\cite{ye2025}.
 
 This model has 5 nonnegative equilibria, listed in the order $(P,C,B)$. For simplicity, we write $P^*=\mu/(\varepsilon a)$ and $B^*=\bigl(\gamma vP^*/(H+P^*)-d\bigr)/q$:
 \begin{align*}
@@ -145,7 +147,9 @@ The first condition is the same carrying-capacity requirement as in Model 1; the
 \section{Results}
 
 \subsection{Parameters}
-All parameters remain fixed unless otherwise specified. We set $\mu = 0.069$ day$^{-1}$ based on the 14.5-day larval stage~\cite{pocius2017}; $\varepsilon = 0.4$ caterpillars per plant, based on about 58\% larval survival~\cite{pocius2017}; and $a = 0.00138$ (caterpillar$\cdot$day)$^{-1}$, based on measured leaf consumption~\cite{grant2022,mach2023,fisher2026}. We use $r = 0.015$ day$^{-1}$, assuming milkweed doubles in about 46 days~\cite{xerces2014}, and set $d = 0.048$ day$^{-1}$, corresponding to 20.95-day worker lifespan~\cite{dasilva2000}. We estimate $\beta = 0.0005$ using 0.0149 per flower~\cite{howard2014} and a 1--5\% establishment rate. For Model 2, we use $v = 2428$ visits per bee per day, based on 346.9 minutes of daily foraging~\cite{minahan2018} at 7 visits per minute. We found no explicit estimates for $H$, $\gamma$, and $q$, so we estimate them from context given by literature. Additionally, we varried the estimated parameters by 10\% and the system dynamics show the same behavior in terms of equalibria and stability.
+All parameters remain fixed unless otherwise specified. We set $\mu = 0.069$ day$^{-1}$ based on the 14.5-day larval stage~\cite{pocius2017}; $\varepsilon = 0.4$ caterpillars per plant, based on about 58\% larval survival~\cite{pocius2017}; and $a = 0.00138$ (caterpillar$\cdot$day)$^{-1}$, based on measured leaf consumption~\cite{grant2022,mach2023,fisher2026}. We use $r = 0.015$ day$^{-1}$, assuming milkweed doubles in about 46 days~\cite{xerces2014}, and set $d = 0.048$ day$^{-1}$, corresponding to 20.95-day worker lifespan~\cite{dasilva2000}. We estimate $\beta = 0.0005$ using 0.0149 per flower~\cite{howard2014} and a 1--5\% establishment rate. For Model 2, we use $v = 2428$ visits per bee per day, based on 346.9 minutes of daily foraging~\cite{minahan2018} at 7 visits per minute.
+
+We found no explicit estimates for $H$, $\gamma$, and $q$, so we estimate them to be $H=25$, $\gamma = 5.93 \times 10^{-5}$, and $q = 0.00406$. We calibrated these parametes using literature informed rates, assuming that abundant plants allow bees to exceed natural mortality while competition balances excess bee growth. Additionally, we varied these estimated parameters by 10\%, and the system dynamics show the same qualitative behavior in terms of equalibria and stability, supporting their use as reasonable estimates.
 
 \subsection{Model 1}
 \leavevmode\par
@@ -188,23 +192,22 @@ Note that for $K=200$, Figure 2 shows that the coexistence equilibrium is stable
 
 The bifurcation diagrams for Model 2 show how the equilibrium populations of plants, caterpillars, and bees change in both stability and feasibility as the plant carrying capacity ($K$) increases. Adding bees introduces two additional possible equilibria: coexistence between plants and bees (orange), and coexistence among all three populations (green).
 
-For Model 2, we calibrated $H = 25$ plants, $\gamma = 5.93 \times 10^{-5}$, and $q = 0.00406$ so that the bee population has a stable, positive equilibrium. For our chosen parameters, the plants-only equilibrium (blue) loses stability near $K=12.50$, where $\tfrac{\gamma v K}{H + K}$ first exceeds $d$, allowing stable plant--bee coexistence. The plant--bee equilibrium then loses stability at $K=125$, allowing stable three-species coexistence. Over $125<K\leq200$, caterpillar abundance increases with carrying capacity, while plant abundance remains at 125 and bee abundance remains approximately constant. Interestingly, at $K=200$, both models predict 125 plants, but Model 2 supports approximately 43 caterpillars compared with 4 in Model 1. Bees support additional plant growth, allowing more caterpillars to survive; however, increased caterpillar consumption leaves the equilibrium plant population unchanged.
+The plants-only equilibrium (blue) loses stability near $K=12.50$, where $\tfrac{\gamma v K}{H + K}$ first exceeds $d$, allowing stable plant--bee coexistence. The plant--bee equilibrium then loses stability at $K=125$, allowing stable three-species coexistence. Over $125<K\leq200$, caterpillar abundance increases with carrying capacity, while plant abundance remains at 125 and bee abundance remains approximately constant. Interestingly, at $K=200$, both models predict 125 plants, but Model 2 supports approximately 43 caterpillars compared with 4 in Model 1. Bees support additional plant growth, allowing more caterpillars to survive; however, increased caterpillar consumption leaves the equilibrium plant population unchanged.
 
 \FloatBarrier
 
-\clearpage
 \subsection{Interventions}
 \leavevmode\par
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=0.72\textwidth]{Population Dynamics No Intervention.png}
+\includegraphics[width=0.60\textwidth]{Population Dynamics No Intervention.png}
 
 \medskip
-\includegraphics[width=0.72\textwidth]{Population Dynamics Bee Support.png}
+\includegraphics[width=0.60\textwidth]{Population Dynamics Bee Support.png}
 
 \medskip
-\includegraphics[width=0.72\textwidth]{Population Dynamics Caterpillar Reduction.png}
+\includegraphics[width=0.60\textwidth]{Population Dynamics Caterpillar Reduction.png}
 
 \caption{Model 2 population dynamics at $K=200$ with no intervention (top), bee support through a 20\% decrease in bee mortality (middle), and caterpillar reduction through a 20\% increase in caterpillar mortality (bottom). All simulations use the same initial populations.}
 \label{fig:interventions}
@@ -231,13 +234,13 @@ Our simulations showed that supporting bees alone did not produce a lasting impr
 
 \subsection{Limitations and Future Work}
 
-Although our models captured several important ecological relationships, they simplified a much more complex ecosystem. We assumed constant growth, mortality, and interaction rates and did not account for seasonal changes, environmental conditions, or other species that could influence population dynamics. Although our parameter values were informed by published literature and biologically motivated estimates, we did not calibrate the model against observed population data from a specific ecosystem. Several parameters were estimated or calibrated rather than measured ($\varepsilon$, $H$, $\gamma$, $q$), $\beta$ combines a published fruit-set value with an assumed establishment rate, and some inputs came from related systems, including a neotropical bumble bee species for worker lifespan and ornamental milkweed for leaf consumption. With more time, we could incorporate real ecological data, investigate seasonal effects, and explore additional interventions.
+Although our models captured several important ecological relationships, they simplified a much more complex ecosystem. We assumed constant growth, mortality, and interaction rates and did not account for seasonal changes, environmental conditions, or other species that could influence population dynamics. Although our parameter values were informed by published literature and biologically motivated estimates, we did not calibrate the model against observed population data from a specific ecosystem. Several parameters were estimated rather than measured ($\varepsilon$, $H$, $\gamma$, $q$), $\beta$ combines a published fruit-set value with an assumed establishment rate, and some inputs came from related systems, including a neotropical bumble bee species for worker lifespan and ornamental milkweed for leaf consumption. With more time, we could continue searching for measured parameters, incorporate real ecological data, investigate seasonal effects, and explore additional interventions.
 
 Overall, this project helped us understand how systems of ordinary differential equations can be used to represent biological interactions and predict long-term population behavior. We also learned how equilibrium and stability analysis can help identify the conditions under which species can coexist. While our models cannot capture every aspect of a real ecosystem, they provide useful insight into how plants, caterpillars, and bees depend on one another and how different strategies of managing the ecosystem can influence their populations.
 
 \section{AI Disclosure}
 
-AI was used in the following ways on this project: AI was used to search for potential datasets and research sources, work through errors in code, and check equilibrium calculations to see if they were realistic.
+AI was used in the following ways on this project: AI was used to search for potential datasets and research sources, work through errors in code, and check equilibrium calculations.
 
 AI was not used to write the text of the report, develop the models, nor analyze and evaluate our models, except as a peer reviewer after we had already submitted our draft for peer review.
 
