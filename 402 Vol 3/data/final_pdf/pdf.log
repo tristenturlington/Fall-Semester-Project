@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.11)  5 DEC 2026 15:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.11)  5 DEC 2026 21:00
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -300,41 +300,32 @@ Package hyperref Info: Link coloring OFF on input line 19.
 
 Class amsart Warning: Abstract should precede \maketitle in AMS document classes; reported on input line 29.
 
-
-LaTeX Warning: Citation `Vandermeersch' on page 1 undefined on input line 41.
-
-[1{C:/Users/kybel/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
-<lifeexpectancypred.png, id=50, 570.933pt x 354.123pt>
+[1{C:/Users/kybel/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2]
+<lifeexpectancypred.png, id=57, 570.933pt x 354.123pt>
 File: lifeexpectancypred.png Graphic file (type png)
 <use lifeexpectancypred.png>
-Package pdftex.def Info: lifeexpectancypred.png  used on input line 88.
-(pdftex.def)             Requested size: 360.0pt x 223.29858pt.
- [2] [3 <./lifeexpectancypred.png>] [4]
-No file pdf.bbl.
-(pdf.aux)
+Package pdftex.def Info: lifeexpectancypred.png  used on input line 87.
+(pdftex.def)             Requested size: 270.0pt x 167.47528pt.
+ [3 <./lifeexpectancypred.png>] [4] (pdf.bbl) [5] (pdf.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `pdf.out' has not changed.
-(rerunfilecheck)             Checksum: ADF9EEF031BC21A1FCEC1CD35AFCA36E;1622.
+(rerunfilecheck)             Checksum: 28EEE328586CA4AA572FE157FE604C91;1797.
  ) 
 Here is how much of TeX's memory you used:
- 10214 strings out of 467867
- 153918 string characters out of 5418334
- 568624 words of memory out of 5000000
+ 10216 strings out of 467867
+ 154048 string characters out of 5418334
+ 569671 words of memory out of 5000000
  38811 multiletter control sequences out of 15000+600000
- 636160 words of font info for 72 fonts, out of 8000000 for 9000
+ 634722 words of font info for 67 fonts, out of 8000000 for 9000
  1302 hyphenation exceptions out of 8191
- 75i,8n,79p,1111b,461s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,1111b,491s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti9.pfb>
-Output written on pdf.pdf (4 pages, 157249 bytes).
+Output written on pdf.pdf (5 pages, 171310 bytes).
 PDF statistics:
- 103 PDF objects out of 1000 (max. 8388607)
- 16 named destinations out of 1000 (max. 500000)
+ 109 PDF objects out of 1000 (max. 8388607)
+ 18 named destinations out of 1000 (max. 500000)
  78 words of extra memory for PDF output out of 10000 (max. 10000000)
 
