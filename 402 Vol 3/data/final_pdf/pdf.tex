@@ -33,7 +33,7 @@ In this paper, we explore models for predicting life expectancy. We use life exp
 %% First Section
 \section{Research Questions and Data Overview}
 
-The human experience depends not only on your quality of life, but also on length of life. While individual lifespans can be somewhat random, life expectancy gives an estimate at a population level. This estimate varies with health, economic, and social factors. Our research focuses on determining which factors are most influential when predicting life expectancy and if that differs by region, the minimum number of factors needed to predict life expectancy within a certain error, and whether combinations of factors identified through PCA are effective at predicting life expectancy. Identifying the dominant factors for life expectancy helps scientists and humanitarian organizations concentrate their effort on making changes in the most influential areas. Often budgets and resources are limited, so rankings of factor importance like the one we will build aids in efficient allocation of available resources.
+The human experience depends not only on quality of life, but also on length of life. While individual lifespans can be somewhat random, life expectancy gives an estimate at a population level. This estimate varies with health, economic, and social factors. Our research focuses on determining which factors are most influential when predicting life expectancy and if that differs by region, the minimum number of factors needed to predict life expectancy within a certain error, and whether combinations of factors identified through PCA are effective at predicting life expectancy. Identifying the dominant factors for life expectancy helps scientists and humanitarian organizations concentrate their effort on making changes in the most influential areas. Often budgets and resources are limited, so rankings of factor importance like the one we will build aids in efficient allocation of available resources.
 
 Our chosen \textit{Life Expectancy (WHO)} data set contains 2,938 observations from 193 countries from the years 2000-2015. Each row represents a country in a specific year and includes its average life expectancy as well as health indicators such as HIV/AIDS- related mortality, vaccination records, BMI, and socioeconomic indicators such as income, schooling, and the country's developmental status. This dataset is a good choice because of the breadth of regions it records data for, and the variety of indicators it measures. This allows us to examine global patterns. Previous work has used this dataset for comparison of tree-based classification methods in predicting life expectancy in Asian countries. Our analysis extends this globally and predicts life ecpectancy numerically through regression as opposed to classification.~\cite{pisal2022}
 
@@ -88,8 +88,7 @@ We using the decision tree regression model built in Section 2.1 and its feature
 \end{center}
 \caption{Cross-validation RMSE as the number of predictors increases. 
 Using two factors, HIV/AIDS and income composition of resources, 
-produced the lowest RMSE of 4.22 years. Adding more factors did 
-not substantially improve prediction accuracy.  
+produced the lowest RMSE of 4.22 years. 
 }
 \label{fig:MeanSquaredError} % for automatic cross referencing
 \end{figure}
@@ -102,18 +101,74 @@ These results suggest that only two factors, HIV/AIDS and income composition of 
 
 Because HIV/AIDS was such a dominant predictor of life expectancy, we wanted to know whether it was its dominance was due to it being dominant globally, or whether its ranking primarily reflected its strong influence in certain regions.
 
-We used the same modeling set up as in the previous sections, but grouped countries by continent and trained a separate regression tree for each continent. Interestingly, HIV/AIDS was not the most important predictor everywhere. It remained the dominant predictor in Africa and North America, but it became income composition of resources ranked for Asia and South America, thinness among children aged 5--9 for Europe, and schooling for Australia. These differences suggest that the global ranking does not fully reflect regional patterns in predictor importance.
+We used the same modeling set up as in the previous sections, but grouped countries by continent and trained a separate regression tree for each continent. Interestingly, HIV/AIDS was not the most important predictor everywhere. It remained the dominant predictor in Africa and North America, but it became income composition of resources for Asia and South America, thinness among children aged 5--9 for Europe, and schooling for Australia. These differences suggest that the global ranking does not fully reflect regional patterns in predictor importance.
 
-**INSERT FIG OF MAP HERE MAYBE :))**
+**INSERT FIG OF MAP HERE IF SPACE MAYBE :))**
 \subsection{Model 3 -- Principal Component Analysis}
-Text for this model.
 
+We then used Principal Component Analysis (PCA) to examine whether components capturing variation in the predictors could predict life expectancy effectively. This time, we trained a model using the Random Forest algorithm to demonstrate the ability of multiple algorithms to describe the data. We created a Pipeline to handle missing data, standardize predictors, calculate PCA components, and then pass those components to the forest. The top two predictors of life expectancy were HIV/AIDS and income composition of resources just like the DecissionTreeRegressor algorithm found. Then we identified the top two principal components after using PCA.  Principal component 1 (PC1) explained 32.09\% of the variance in data and PC2 described an additional 10.76\% of the variance. Their makeup is described in table~\ref{tab:pca-components}.
+
+We then wanted to test whether using the top two principal components did better at predicting life expectancy than the top two features. The results are as follows:
+
+\begingroup
+\setlength{\intextsep}{6pt}
+\setlength{\captionindent}{0pt}
+\setlength{\belowcaptionskip}{6pt}
+\begin{table}[H]
+\centering
+\begin{minipage}[t]{0.54\textwidth}
+\vspace{0pt}
+\centering
+\caption{Component composition.}
+\label{tab:pca-components}
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}llr@{}}
+\hline
+PC & Composition & Weight \\
+\hline
+PC1 & Income composition & 0.384 \\
+ & Schooling & 0.374 \\
+ & Status & 0.295 \\
+\hline
+PC2 & Diphtheria & 0.454 \\
+ & Polio & 0.436 \\
+ & Percentage expenditure & $-0.420$ \\
+\hline
+\end{tabular}
+\par\vspace{3pt}
+{\scriptsize Three largest weights by absolute value.}
+\end{minipage}\hfill%
+\begin{minipage}[t]{0.43\textwidth}
+\vspace{0pt}
+\centering
+\caption{Test RMSE.}
+\label{tab:pca-rmse}
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}lr@{}}
+\hline
+Inputs & \shortstack{RMSE\\(years)} \\
+\hline
+\begin{tabular}[t]{@{}l@{}}HIV/AIDS and\\income composition\\of resources\end{tabular} & 4.04 \\
+PC1 and PC2 & 6.20 \\
+\hline
+\end{tabular}
+\end{minipage}
+\end{table}
+\endgroup
+
+As seen in Table~\ref{tab:pca-rmse}, using the two highest-ranked predictors does better at predicting life expectancy (smaller RMSE) than the first two principal components. Although the first two principal components take into account multiple predictors (see Table~\ref{tab:pca-components}) and capture substantial variation in the predictors, that does not translate to better predictive accuracy in this case.
 
 %%Fourth Section
 \section{Analysis/Conclusions}
 
-Discuss the appropriateness of the techniques/methods you employed in modeling. Did your group appropriately model the chosen phenomenon? If not, what different steps could you have taken if you had more time? What did you learn about the techniques/method that were used in the group project? If your model was successful, what additional insight/conclusions could you obtain from it? For instance, if you had a successfully modified SIR model, how might it affect different government policy? If you had a successful model for the spread of inaccurate information on social media, how might it be implemented to help reduce the spread of inaccurate information?
+Analysis here (see rubric), then conclude with
 
+
+\subsection{Ethical Implications}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Bibliography below

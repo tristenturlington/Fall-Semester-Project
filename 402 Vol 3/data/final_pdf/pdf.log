@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.11)  5 DEC 2026 21:00
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.11)  6 DEC 2026 16:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -301,31 +301,34 @@ Package hyperref Info: Link coloring OFF on input line 19.
 Class amsart Warning: Abstract should precede \maketitle in AMS document classes; reported on input line 29.
 
 [1{C:/Users/kybel/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2]
-<lifeexpectancypred.png, id=57, 570.933pt x 354.123pt>
+<lifeexpectancypred.png, id=61, 570.933pt x 354.123pt>
 File: lifeexpectancypred.png Graphic file (type png)
 <use lifeexpectancypred.png>
 Package pdftex.def Info: lifeexpectancypred.png  used on input line 87.
 (pdftex.def)             Requested size: 270.0pt x 167.47528pt.
- [3 <./lifeexpectancypred.png>] [4] (pdf.bbl) [5] (pdf.aux)
+ [3 <./lifeexpectancypred.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [4] [5] (pdf.bbl) [6] (pdf.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `pdf.out' has not changed.
-(rerunfilecheck)             Checksum: 28EEE328586CA4AA572FE157FE604C91;1797.
+(rerunfilecheck)             Checksum: 5E0B99DD367D9AE1C99E0A423C338584;1986.
  ) 
 Here is how much of TeX's memory you used:
- 10216 strings out of 467867
- 154048 string characters out of 5418334
- 569671 words of memory out of 5000000
- 38811 multiletter control sequences out of 15000+600000
+ 10226 strings out of 467867
+ 154196 string characters out of 5418334
+ 569675 words of memory out of 5000000
+ 38817 multiletter control sequences out of 15000+600000
  634722 words of font info for 67 fonts, out of 8000000 for 9000
  1302 hyphenation exceptions out of 8191
- 75i,12n,79p,1111b,491s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti9.pfb>
-Output written on pdf.pdf (5 pages, 171310 bytes).
+ 75i,16n,79p,1111b,491s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/kybel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti9.pfb>
+Output written on pdf.pdf (6 pages, 194894 bytes).
 PDF statistics:
- 109 PDF objects out of 1000 (max. 8388607)
- 18 named destinations out of 1000 (max. 500000)
- 78 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 133 PDF objects out of 1000 (max. 8388607)
+ 22 named destinations out of 1000 (max. 500000)
+ 86 words of extra memory for PDF output out of 10000 (max. 10000000)
 
