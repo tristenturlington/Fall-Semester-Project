@@ -31,7 +31,7 @@ In this paper, we explore models for predicting life expectancy. We use life exp
 \end{abstract}
 
 %% First Section
-\section{Research Questions and Data Overview}
+\section{Research question and overview of the data}
 
 The human experience depends not only on quality of life, but also on length of life. While individual lifespans can be somewhat random, life expectancy gives an estimate at a population level. This estimate varies with health, economic, and social factors. Our research focuses on determining which factors are most influential when predicting life expectancy and if that differs by region, the minimum number of factors needed to predict life expectancy within a certain error, and whether combinations of factors identified through PCA are effective at predicting life expectancy. Identifying the dominant factors for life expectancy helps scientists and humanitarian organizations concentrate their effort on making changes in the most influential areas. Often budgets and resources are limited, so rankings of factor importance like the one we will build aids in efficient allocation of available resources.
 
@@ -39,16 +39,16 @@ Our chosen \textit{Life Expectancy (WHO)} data set contains 2,938 observations f
 
 We initially expected our analysis to reveal that the strongest predictor of life expectancy is the country's developmental status because it intrinsically reflects a lot of other factors included in the dataset such as differences in education or access to healthcare. We also expect the strongest predictors to vary by region. While this dataset is extensive in the countries and factors it contains, a weakness is that it has missing values and overlapping information among features.
 
-\subsection{Data Cleaning}
+\section{Data Cleaning / Feature Engineering}
 
 We excluded rows with missing life expectancy (10 rows), and filled in other missing values with the training-data median value for that column. To make all the included predictors numerical, we encoded developing status as 0 and developed as 1. We excluded columns with a strong correlation with other columns such as the thinness among ages 1-19 column with a 0.939 correlation with the thinness among ages 5-9 column, and the under-five deaths column with a 0.997 correlation with the infant deaths column. We also excluded adult mortality since that highly relates to what we want to predict. We excluded country from the predictors but retained it for grouping. Additionally, we excluded year since our focus was not on modeling changes over time. 16 predictors remained for tree analysis.
 
 %% Second Section 
-\section{Modeling}
-\subsection{Ranking Feature Importance}
-We fit a regression tree to all countries to see which factors best predicts life expectancy. A tree is useful here becasue its structure splits on the factor that best seperates their life expectancies. To avoid having data from the same country in both the training and testing sets, we split the data by country. We then used five-fold group cross-validation to find the best tree paramters.
+\section{Data Visualization and Basic Analysis}
+\subsection{Model 1 -- Ranking Feature Importance}
+We fit a regression tree to all countries to see which factors best predict life expectancy. A tree is useful here becasue its structure splits on the factor that best separates their life expectancies. To avoid having data from the same country in both the training and testing sets, we split the data by country. We then used five-fold group cross-validation to find the best tree parameters.
 
-Our first run did not give us necesarily what we wanted. The tree kept splitting on the same factor repeatedly and it used adult mortality, which is too close to what we are solving for in our outcome. Thus in our next run, we removed adult morality rate, under five deaths, and the thinness column, still taking into account infant deaths. This result was much clearer. HIV/AIDS death rate dominated the tree, accounting for about 66\% of the total error reduction. The root split was about 0.7, seperating countries with an average life expectancy near 74 years from those near 57 years. Income composition of resources was second and schooling being the third most important factor. These two overlap heavily becasue both reflect overall development. Nearly every other factor, including alcohol, health spending , vaccination coverage , measles, and development status, contributed close to 0 in this regression tree model.
+Our first run did not give us necesarily what we wanted. The tree kept splitting on the same factor repeatedly and it used adult mortality, which is too close to what we are solving for in our outcome. Thus in our next run, we removed adult morality rate, under five deaths, and the thinness column, still taking into account infant deaths. This result was much clearer. HIV/AIDS death rate dominated the tree, accounting for about 66\% of the total error reduction. The root split was about 0.7, seperating countries with an average life expectancy near 74 years from those near 57 years. Income composition of resources was second and schooling being the third most important factor. These two overlap heavily because both reflect overall development. Nearly every other factor, including alcohol, health spending , vaccination coverage , measles, and development status, contributed close to 0 in this regression tree model.
 
 \begingroup
 \setlength{\intextsep}{6pt}
@@ -77,10 +77,10 @@ Rank & Predictor & Importance & Rank & Predictor & Importance \\
 \endgroup
 \FloatBarrier
 
-\subsection{Model 1 -- Factor Accuracy}
+\subsection{Model 2 -- Factor Accuracy}
 We then ask what is the smallest number factors are actually necessary to predict life expectancy reasonably well. We wanted to determine whether a large number of health and economic indicators were needed or whether just a few factors could provide an accurate prediction.
 
-We using the decision tree regression model built in Section 2.1 and its feature importance ranking. Using those rankings, we repeatedly fitted models using only the top one factor, the top two factors, and so on. This allowed us to see how prediction accuracy changed as additional factors were included.
+We use the decision tree regression model built in Model 1 and its feature importance ranking. Using those rankings, we repeatedly fitted models using only the top one factor, the top two factors, and so on. This allowed us to see how prediction accuracy changed as additional factors were included.
 
 \begin{figure}[H]
 \begin{center} %Put your images in a figure like this
@@ -97,16 +97,16 @@ HIV/AIDS was the most important predictor of life expectancy. When using only HI
 
 These results suggest that only two factors, HIV/AIDS and income composition of resources, are needed to predict life expectancy reasonably well. Although life expectancy is influenced by many different social, economic, and health conditions, a small number of indicators can capture much of the predictive information in the data.
 
-\subsection{Model 2 -- Life Expectancy by Continent}
+\subsection{Model 3 -- Life Expectancy by Continent}
 
-Because HIV/AIDS was such a dominant predictor of life expectancy, we wanted to know whether it was its dominance was due to it being dominant globally, or whether its ranking primarily reflected its strong influence in certain regions.
+Because HIV/AIDS was such a dominant predictor of life expectancy, we wanted to know whether its dominance globally was driven by certain regions, or whether its ranking primarily reflected its strong influence in certain regions.
 
 We used the same modeling set up as in the previous sections, but grouped countries by continent and trained a separate regression tree for each continent. Interestingly, HIV/AIDS was not the most important predictor everywhere. It remained the dominant predictor in Africa and North America, but it became income composition of resources for Asia and South America, thinness among children aged 5--9 for Europe, and schooling for Australia. These differences suggest that the global ranking does not fully reflect regional patterns in predictor importance.
 
 **INSERT FIG OF MAP HERE IF SPACE MAYBE :))**
-\subsection{Model 3 -- Principal Component Analysis}
+\subsection{Model 4 -- Principal Component Analysis}
 
-We then used Principal Component Analysis (PCA) to examine whether components capturing variation in the predictors could predict life expectancy effectively. This time, we trained a model using the Random Forest algorithm to demonstrate the ability of multiple algorithms to describe the data. We created a Pipeline to handle missing data, standardize predictors, calculate PCA components, and then pass those components to the forest. The top two predictors of life expectancy were HIV/AIDS and income composition of resources just like the DecissionTreeRegressor algorithm found. Then we identified the top two principal components after using PCA.  Principal component 1 (PC1) explained 32.09\% of the variance in data and PC2 described an additional 10.76\% of the variance. Their makeup is described in table~\ref{tab:pca-components}.
+We then used Principal Component Analysis (PCA) to examine whether components capturing variation in the predictors could predict life expectancy effectively. This time, we trained a model using the Random Forest algorithm to demonstrate the ability of multiple algorithms to describe the data. We created a Pipeline to handle missing data, standardize predictors, calculate PCA components, and then pass those components to the forest. The top two predictors of life expectancy were HIV/AIDS and income composition of resources just like the DecisionTreeRegressor algorithm found. Then we identified the top two principal components after using PCA.  Principal component 1 (PC1) explained 32.09\% of the variance in data and PC2 described an additional 10.76\% of the variance. Their makeup is described in table~\ref{tab:pca-components}.
 
 We then wanted to test whether using the top two principal components did better at predicting life expectancy than the top two features. The results are as follows:
 
@@ -163,12 +163,25 @@ PC1 and PC2 & 6.20 \\
 As seen in Table~\ref{tab:pca-rmse}, using the two highest-ranked predictors does better at predicting life expectancy (smaller RMSE) than the first two principal components. Although the first two principal components take into account multiple predictors (see Table~\ref{tab:pca-components}) and capture substantial variation in the predictors, that does not translate to better predictive accuracy in this case.
 
 %%Fourth Section
-\section{Analysis/Conclusions}
+\section{Learning Algorithms and In-depth Analysis}
 
-Analysis here (see rubric). Possible things to mention: how our hypothesis of status being the biggest predictor was absolutely not true (maybe figure out a reason why? could be because the status column is really correlated with another column so the tree always chose to split on the feature very simialr to it, maybe check out the correlation between columns). Also another topic would be about how HIV was the the strongest global predictor but when we split by continent it only was the stringest in North America and Africa, maybe state a plausible reason why that is the case ? idkkkk kinda werid)
+We chose decision tree regression because it can identify important predictors without assuming linear relationships and provides feature importance rankings. We also used PCA with Random Forest to investigate whether combinations of variables could provide better predictions than individual predictors.
 
+One unexpected result was that development status was not the strongest predictor of life expectancy. One possible explanation is that development status overlaps with other socioeconomic indicators, particularly income composition of resources and schooling. Because decision trees select variables that provide useful splits, these other indicators may have captured similar information. Examining correlations between these variables could help us better understand this result.
 
-\subsection{Ethical Implications}
+We also found that HIV/AIDS was the strongest global predictor but was not the strongest predictor in every continent. One possible explanation is that the prevalence and impact of HIV/AIDS vary geographically. In some regions, differences in HIV/AIDS rates may be more closely associated with differences in life expectancy, while in others, economic or nutritional indicators may be more useful for prediction. This demonstrates why regional models can reveal patterns that a single global model might overlook.
+
+Our results revealed meaningful patterns, although predictive relationships do not necessarily establish causation. Next semester, we could explore more advanced techniques to investigate interactions between variables and better understand why these relationships differ across regions.
+
+\section{Ethical Implications and Conclusions}
+
+There are ethical considerations when collecting and using health and socioeconomic data. Differences in how countries collect and report information may affect the reliability of our results. Additionally, our findings could be misunderstood if feature importance is interpreted as causation. For example, HIV/AIDS being the strongest predictor does not mean it is the only factor determining life expectancy. Our models do not identify direct cause-and-effect relationships.
+
+Because our dataset contains country-level averages rather than individual medical records, it presents fewer direct privacy concerns than research using personally identifiable health information. However, conclusions about entire countries should still be made carefully to avoid unfair generalizations.
+
+Our models could also be misused if organizations relied on their predictions when deciding how to distribute public health resources. This could create a feedback loop if predictions influence funding decisions and those decisions reinforce health inequalities. To prevent this, predictions should be considered alongside other information such as local needs, public health expertise, ect.
+
+Overall, our research demonstrates that machine learning can identify useful patterns in global health data. We found that a small number of health and economic indicators can provide useful predictions of life expectancy, although the most important factors differ across continents. However, our dataset only covers 2000–2015, and our models cannot establish causation. Therefore, these findings should be interpreted carefully and used to support, rather than replace, informed public health decisions.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Bibliography below

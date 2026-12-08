@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex pdf"] 0 "pdf.aux" "pdf.bbl" "pdf" 1796103984.21221 0
+["bibtex pdf"] 1796704408.71004 "pdf.aux" "pdf.bbl" "pdf" 1796704409.38947 0
+  "./refs.bib" 1796693569.054 454 3156382ccb651b1f6b6c39ef54077618 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/base/alpha.bst" 1292289607 23907 a5f93555796fb564b924339521f10a7c ""
-  "pdf.aux" 0 -1 0 "pdflatex"
-  "refs.bib" 0 -1 0 ""
+  "pdf.aux" 1796704409.19669 2891 ffe513c007797dafdcb130e1a7baa5d7 "pdflatex"
   (generated)
   "pdf.bbl"
   "pdf.blg"
   (rewritten before read)
-["pdflatex"] 1796103983.66353 "/Users/ashtynwhipple/School/Fall-Semester-Project/402 Vol 3/data/final_pdf/pdf.tex" "pdf.pdf" "pdf" 1796103984.21233 0
-  "/Users/ashtynwhipple/School/Fall-Semester-Project/402 Vol 3/data/final_pdf/pdf.tex" 1796103982.95669 9030 9cb1ce716e944cb12443942b5118a26b ""
+["pdflatex"] 1796704408.79656 "/Users/ashtynwhipple/School/Fall-Semester-Project/402 Vol 3/data/final_pdf/pdf.tex" "pdf.pdf" "pdf" 1796704409.38957 0
+  "/Users/ashtynwhipple/School/Fall-Semester-Project/402 Vol 3/data/final_pdf/pdf.tex" 1796704407.8585 16574 7ae989958e362de488c07d1cfc0dd29a ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex9.tfm" 1246382020 996 a18840b13b499c08ac2de96a99eda4bc ""
@@ -32,9 +32,11 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmti9.tfm" 1136768653 1476 cccc6cc4935c18ec3d5623b77ecb8b74 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb" 1248133631 34811 78b52f49e893bcba91bd7581cdc144c0 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb" 1248133631 32001 6aeea3afe875097b1eb0da29acd61e28 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1248133631 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1248133631 35752 024fb6c41858982481f6968b5fc26508 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb" 1248133631 32726 0a1aea6fcd6468ee2cf64d891f5c43c8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb" 1248133631 33993 9b89b85fd2d9df0482bd47194d1d3bf3 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1248133631 32569 5e5ddc8df908dea60932f3c484a54c0d ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb" 1248133631 37944 359e864bd06cde3b1cf57bb20757fb06 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti9.pfb" 1248133631 36310 f5ddc6715cc60deb16d9db5ded6a9391 ""
   "/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
@@ -63,6 +65,7 @@
   "/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty" 1748806692 2444 9983e1d0683f102e3b190c64a49313aa ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty" 1579991033 13886 d1306dcf79a944f6988e688c1785f9ce ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty" 1759437024 46885 8953c67ffba03252c6090aa19568b8ba ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/float/float.sty" 1137110151 6749 16d2656a1984957e674b149555f1ea1d ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg" 1465944070 1224 978390e9c2234eab29404bc21b268d1e ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def" 1759176675 19626 23e2822b9b2b5005f4c549ca98b9334d ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty" 1748806692 18363 69bb4f5538964bfea50d1e6d89cbe69f ""
@@ -87,11 +90,11 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1794100315 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "lifeexpectancypred.png" 1796103832.1025 31614 987e51db4b0fcb9b1ace75ead5b18d74 ""
-  "pdf.aux" 1796103984.00884 2013 9a517b87965f7c82762fb2101c5cf724 "pdflatex"
-  "pdf.bbl" 0 -1 0 "bibtex pdf"
-  "pdf.out" 1796103984.00934 1401 e718fc70c9c336713fe5c1363e817b64 "pdflatex"
-  "pdf.tex" 1796103982.95669 9030 9cb1ce716e944cb12443942b5118a26b ""
+  "lifeexpectancypred.png" 1796693569.04618 32514 5c68ca5491c4b03dc12697db535d1d68 ""
+  "pdf.aux" 1796704409.19669 2891 ffe513c007797dafdcb130e1a7baa5d7 "pdflatex"
+  "pdf.bbl" 1796704408.79505 349 dfaf51446718bb7ef40e27f1fe1cfcf0 "bibtex pdf"
+  "pdf.out" 1796704409.19709 2515 13773aec4738c0f1e13b59edbdb9c8ee "pdflatex"
+  "pdf.tex" 1796704407.8585 16574 7ae989958e362de488c07d1cfc0dd29a ""
   (generated)
   "pdf.aux"
   "pdf.log"
